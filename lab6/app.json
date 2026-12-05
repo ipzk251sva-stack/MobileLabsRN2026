@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Lab6",
+    "slug": "lab6",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lab6",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
