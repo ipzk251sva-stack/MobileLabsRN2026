@@ -32,13 +32,25 @@ Firebase-проєкт: `lab6-6dc3b`. Конфігурація клієнта м�
 
 ## Скріншоти роботи застосунку
 
-| Екран | Зображення |
-|---|---|
-| Вхід | ![Екран входу](screenshots/login.jpg) |
-| Профіль користувача | ![Профіль](screenshots/profile.png) |
-| Успішне збереження профілю у Firestore | ![Профіль збережено](screenshots/profile-saved.png) |
-| Підтвердження видалення акаунта | ![Підтвердження видалення акаунта](screenshots/delete-confirmation.png) |
-| Повторне підтвердження паролем | ![Повторне підтвердження паролем](screenshots/delete-reauthentication.png) |
+### Вхід
+
+<img src="screenshots/login.jpg" width="280" alt="Екран входу">
+
+### Профіль користувача
+
+<img src="screenshots/profile.png" width="280" alt="Профіль користувача">
+
+### Збереження профілю у Firestore
+
+<img src="screenshots/profile-saved.png" width="280" alt="Підтвердження збереження профілю">
+
+### Підтвердження видалення акаунта
+
+<img src="screenshots/delete-confirmation.png" width="280" alt="Підтвердження видалення акаунта">
+
+### Повторне введення пароля для видалення
+
+<img src="screenshots/delete-reauthentication.png" width="280" alt="Повторне підтвердження паролем">
 
 На скріншотах профілю приховано адресу електронної пошти та UID.
 
