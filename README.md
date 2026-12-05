@@ -11,6 +11,6 @@
 2. [Lab 2](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab2)
 3. [Lab 3](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab3)
 4. [Lab 4](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab4)
-5. [Lab 5 — Фінальний проєкт](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab5)
+5. [Lab 5 — Файловий менеджер](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab5)
 6. [Lab 6](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab6)
 7. [Lab 7](https://github.com/ipzk251sva-stack/MobileLabsRN2026/tree/main/lab7)
