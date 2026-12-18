@@ -15,20 +15,20 @@
 
 ## Запуск
 
-Потрібні Node.js і npm. Із папки `lab6` виконай:
+Для запуску потрібні Node.js і npm. У папці `lab6` встановлюються залежності та запускається Expo.
 
 ```bash
 npm install
 npx expo start
 ```
 
-Для Android можна запустити `npm run android` або відсканувати QR-код Expo Go.
+На Android-емуляторі застосунок запускається командою `npm run android`, на телефоні — через Expo Go за QR-кодом.
 
 Firebase-проєкт: `lab6-6dc3b`. Конфігурація клієнта міститься у `src/lib/firebase.ts`. Це клієнтська конфігурація Firebase; доступ до даних обмежують правила `firestore.rules`.
 
 ## Firestore Security Rules
 
-Скопіюй вміст `firestore.rules` у **Firestore → Rules** у Firebase Console та натисни **Publish**. Правила дозволяють читати, створювати, змінювати й видаляти лише документ, ID якого збігається з UID авторизованого користувача.
+Правила з файлу `firestore.rules` публікуються в **Firestore → Rules** у Firebase Console кнопкою **Publish**. Вони дозволяють читати, створювати, змінювати й видаляти лише документ, ID якого збігається з UID авторизованого користувача.
 
 ## Скріншоти роботи застосунку
 
