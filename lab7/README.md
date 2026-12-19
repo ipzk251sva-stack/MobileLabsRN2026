@@ -46,6 +46,42 @@
 
 ![Екран входу](screenshots/login.webp)
 
+### Каталог і сортування за ціною
+
+![Каталог і сортування за ціною](screenshots/catalog.webp)
+
+### Фільтр за категорією
+
+![Фільтр за категорією](screenshots/category.webp)
+
+### Пошук товару
+
+![Пошук товару](screenshots/search.webp)
+
+### Сортування за зростанням ціни
+
+![Сортування за зростанням ціни](screenshots/sort.webp)
+
+### Сторінка товару
+
+![Сторінка товару](screenshots/product.webp)
+
+### Додавання товару в кошик
+
+![Додавання товару в кошик](screenshots/added.webp)
+
+### Кошик
+
+![Кошик](screenshots/cart.webp)
+
+### Підтвердження замовлення
+
+![Підтвердження замовлення](screenshots/order-created.webp)
+
+### Профіль
+
+![Профіль](screenshots/profile.webp)
+
 ## Контрольні запитання
 
 ### 1. Чим відрізняються publishable key і secret key? Чому потрібен RLS?
